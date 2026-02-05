@@ -1,0 +1,119 @@
+Create a modern, responsive Barangay Information, Advertisement, and Online Services Website for public use in the Philippines.
+
+The website should have a clean, professional, and community-oriented design, using blue and neutral colors inspired by government websites. It must be mobile-friendly, easy to navigate, and accessible to all residents.
+
+📌 Website Purpose:
+
+Public announcements and classified advertisements
+
+Community information and transparency
+
+Online barangay service requests
+
+🧩 Core Features / Sections:
+
+Barangay Development Plan
+
+Public display of plans, goals, and projects
+
+Barangay Business Directory Map
+
+Interactive map of registered local businesses
+
+Barangay Calendar of Activities
+
+Events, meetings, programs, and schedules
+
+Barangay Classified Ads
+
+Announcements, job postings, buy & sell, services
+
+Barangay Community Feedback / Request Page
+
+Online feedback, suggestions, and concerns
+
+Barangay Projects Monitoring Page
+
+Public project progress and status updates
+
+Barangay Enrollment / Enlistment Information (RA 6972)
+
+Informational page for enlistment requirements
+
+Barangay Financial Transparency Page
+
+Public financial summaries and reports
+
+Barangay Full Disclosure Policy Page
+
+Downloadable official documents
+
+Barangay Inventory Overview (View-Only)
+
+Public list of barangay assets
+
+Sangguniang Kabataan (SK) Page
+
+Youth programs and announcements
+
+Barangay Vaccination Information Page
+
+Vaccination schedules and statistics
+
+Barangay Health Information Page
+
+Health programs and advisories
+
+Our Services – Online Barangay Services
+
+Business Clearance – Online application form with requirements and processing steps
+
+Barangay Clearance / Certificate – Request form with purpose selection and downloadable claim slip
+
+Barangay ID – Application form with photo upload guidelines and appointment notice
+
+Each service should include:
+
+Requirements list
+
+Step-by-step process
+
+Status notice (Submitted / For Processing / Ready for Pickup)
+
+🖥️ Pages to Include:
+
+Home
+
+About the Barangay
+
+Announcements & Ads
+
+Our Services
+
+Business Directory
+
+Calendar of Activities
+
+Projects
+
+Transparency
+
+Health & Vaccination
+
+SK Page
+
+Contact Us
+
+⚙️ Technical Requirements:
+
+Responsive design (desktop, tablet, mobile)
+
+Public-facing website (no admin login page)
+
+Online forms with validation
+
+Search and filter for ads and announcements
+
+Embedded maps and downloadable files
+
+Clean layout suitable for a digital barangay bulletin board
